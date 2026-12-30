@@ -1,9 +1,23 @@
+<div align="center">
+
+<img src="https://cdn.simpleicons.org/kalilinux/557C94" width="140" alt="Kali Linux Logo" />
+
 # ZCode for Kali Linux — GLM-5.4 Guide
 
-![Kali Linux](https://img.shields.io/badge/Kali-Linux-blue?style=flat-square&logo=kalilinux&logoColor=white)
-![GLM-5.4](https://img.shields.io/badge/Model-GLM--5.4-black?style=flat-square)
-![ZCode](https://img.shields.io/badge/ZCode-4.2.1-red?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-Linux%20x64-lightgrey?style=flat-square)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=900&color=557C94&center=true&vCenter=true&width=900&lines=ZCode+on+Kali+Linux;GLM-5.4+AI+Coding+Agent;Real+Projects+%E2%80%A2+Terminal+%E2%80%A2+Git;Learn.+Build.+Secure." alt="ZCode Animated Typing" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1e3a5f,100:557C94&height=140&section=header&text=ZCode%20%2B%20GLM-5.4&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Coding%20Agent%20for%20Kali%20Linux&descAlignY=62&descSize=18" width="100%" alt="ZCode Banner" />
+
+[![Kali Linux](https://img.shields.io/badge/Kali-Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)](#installation-on-kali-linux)
+[![GLM-5.4](https://img.shields.io/badge/Model-GLM--5.4-020617?style=for-the-badge)](#launch-zcode)
+[![ZCode](https://img.shields.io/badge/ZCode-4.2.1-red?style=for-the-badge)](#download-for-kali-linux)
+[![Platform](https://img.shields.io/badge/Platform-Linux%20x64-111827?style=for-the-badge&logo=linux&logoColor=white)](#requirements)
+
+</div>
+
+---
+
+## About This Guide
 
 A simple guide by **UNFORGOUND** to install and use **ZCode** with **GLM-5.4** on **Kali Linux**.
 
@@ -11,20 +25,62 @@ ZCode is an AI coding agent desktop application by Z.ai. It can help with real s
 
 > Official GLM-5.4 announcement: https://z.ai/blog/glm-5.4
 
+> **Learn. Build. Secure.**
+
 ---
 
-## Demo Videos
+## What ZCode Can Do
 
-Watch the videos included in this repository:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- **Video 1:** [Watch Video 1](./1.mp4)
-- **Video 2:** [Watch Video 2](./2.mp4)
+### Real Software Projects
+Work on complete projects with an AI coding agent inside a desktop application.
+
+### Project Files
+Open your project folder and let ZCode understand and work with your files.
+
+### Terminal Commands
+Run and review terminal commands as part of your development workflow.
+
+</td>
+<td width="50%" valign="top">
+
+### Git Workflow
+Use Git alongside ZCode while building and reviewing your project.
+
+### Browser Checks
+Check your work in the browser as part of the development process.
+
+### GLM-5.4 Model
+Select **GLM-5.4** from the model picker after signing in.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+<video src="./1.mp4" controls width="900">
+  <source src="./1.mp4" type="video/mp4" />
+</video>
+
+</div>
 
 ---
 
 ## Download for Kali Linux
 
 Download the official ZCode Linux x64 `.deb` package:
+
+<div align="center">
+
+[![Download ZCode](https://img.shields.io/badge/Download-ZCode%204.2.1%20Linux%20x64%20(.deb)-557C94?style=for-the-badge&logo=debian&logoColor=white)](https://cdn-zcode.z.ai/zcode/electron/releases/4.2.1/linux-x64/ZCode-4.2.1-linux-x64.deb)
+
+</div>
 
 **[Download ZCode 4.2.1 for Linux x64 (.deb)](https://cdn-zcode.z.ai/zcode/electron/releases/4.2.1/linux-x64/ZCode-4.2.1-linux-x64.deb)**
 
@@ -69,6 +125,21 @@ sudo apt --fix-broken install
 
 ---
 
+## How It Works
+
+```mermaid
+flowchart LR
+    A[Download ZCode .deb] --> B[Install on Kali Linux]
+    B --> C[Launch ZCode]
+    C --> D[Sign In / API Key]
+    D --> E[Select GLM-5.4]
+    E --> F[Open Project Folder]
+    F --> G[Give a Clear Task]
+    G --> H[Review Changes]
+```
+
+---
+
 ## Launch ZCode
 
 After installation, launch ZCode from the Kali application menu, or run:
@@ -88,6 +159,17 @@ Then:
 
 ## Requirements
 
+<div align="center">
+
+| Requirement | Detail |
+|---|---|
+| **Operating System** | Kali Linux x64 |
+| **Internet** | Internet connection |
+| **Account** | Z.ai account, GLM Coding Plan, or API key |
+| **Project** | A project folder to work on |
+
+</div>
+
 - Kali Linux x64
 - Internet connection
 - Z.ai account, GLM Coding Plan, or API key
@@ -96,6 +178,13 @@ Then:
 ---
 
 ## Useful Links
+
+<div align="center">
+
+[![GLM-5.4 Blog](https://img.shields.io/badge/Official-GLM--5.4%20Blog-020617?style=for-the-badge&logo=rocket&logoColor=white)](https://z.ai/blog/glm-5.4)
+[![ZCode Download](https://img.shields.io/badge/Download-ZCode%20Linux%20.deb-557C94?style=for-the-badge&logo=debian&logoColor=white)](https://cdn-zcode.z.ai/zcode/electron/releases/4.2.1/linux-x64/ZCode-4.2.1-linux-x64.deb)
+
+</div>
 
 - GLM-5.4 official blog: https://z.ai/blog/glm-5.4
 - ZCode Linux `.deb` download: https://cdn-zcode.z.ai/zcode/electron/releases/4.2.1/linux-x64/ZCode-4.2.1-linux-x64.deb
@@ -114,4 +203,12 @@ Then:
 
 ## UNFORGOUND
 
-Learn. Build. Secure.
+<div align="center">
+
+### Learn. Build. Secure.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:557C94,50:1e3a5f,100:020617&height=120&section=footer&text=ZCode%20%E2%80%A2%20GLM-5.4%20%E2%80%A2%20Kali%20Linux&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=70" width="100%" alt="ZCode Footer" />
+
+**ZCode for Kali Linux — GLM-5.4 Guide by UNFORGOUND**
+
+</div>
